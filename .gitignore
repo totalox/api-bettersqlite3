@@ -1,0 +1,5 @@
+node_modules
+turso.db
+src/lib/turso.ts
+.env
+database.sqlite
